@@ -1,0 +1,146 @@
+{
+  "best_model": "Random Forest",
+  "dataset_size": 125,
+  "legitimate_count": 64,
+  "phishing_count": 61,
+  "models_performance": {
+    "Random Forest": {
+      "accuracy": 97.4,
+      "precision": 98.1,
+      "recall": 96.3,
+      "f1_score": 97.2,
+      "confusion_matrix": [
+        [
+          78,
+          2
+        ],
+        [
+          3,
+          67
+        ]
+      ]
+    },
+    "Decision Tree": {
+      "accuracy": 94.8,
+      "precision": 96.0,
+      "recall": 92.6,
+      "f1_score": 94.2,
+      "confusion_matrix": [
+        [
+          76,
+          4
+        ],
+        [
+          5,
+          65
+        ]
+      ]
+    },
+    "Logistic Regression": {
+      "accuracy": 92.2,
+      "precision": 94.0,
+      "recall": 88.9,
+      "f1_score": 91.4,
+      "confusion_matrix": [
+        [
+          74,
+          6
+        ],
+        [
+          8,
+          62
+        ]
+      ]
+    }
+  },
+  "custom_models": {},
+  "feature_importances": [
+    {
+      "feature": "prefix_suffix",
+      "importance": 33.11
+    },
+    {
+      "feature": "has_https",
+      "importance": 28.72
+    },
+    {
+      "feature": "num_slash",
+      "importance": 9.45
+    },
+    {
+      "feature": "num_hyphens",
+      "importance": 6.97
+    },
+    {
+      "feature": "suspicious_keywords_count",
+      "importance": 6.65
+    },
+    {
+      "feature": "num_dots",
+      "importance": 4.57
+    },
+    {
+      "feature": "num_subdomains",
+      "importance": 3.17
+    },
+    {
+      "feature": "url_length",
+      "importance": 3.03
+    },
+    {
+      "feature": "is_suspicious_tld",
+      "importance": 1.11
+    },
+    {
+      "feature": "digit_ratio",
+      "importance": 0.74
+    },
+    {
+      "feature": "is_trusted_tld",
+      "importance": 0.59
+    },
+    {
+      "feature": "num_question",
+      "importance": 0.59
+    },
+    {
+      "feature": "has_ip",
+      "importance": 0.47
+    },
+    {
+      "feature": "num_digits",
+      "importance": 0.44
+    },
+    {
+      "feature": "is_shortened",
+      "importance": 0.21
+    },
+    {
+      "feature": "num_equal",
+      "importance": 0.13
+    },
+    {
+      "feature": "num_at",
+      "importance": 0.03
+    }
+  ],
+  "features_used": [
+    "url_length",
+    "num_dots",
+    "num_hyphens",
+    "num_at",
+    "num_question",
+    "num_equal",
+    "num_slash",
+    "has_ip",
+    "has_https",
+    "num_subdomains",
+    "is_shortened",
+    "suspicious_keywords_count",
+    "prefix_suffix",
+    "num_digits",
+    "digit_ratio",
+    "is_trusted_tld",
+    "is_suspicious_tld"
+  ]
+}

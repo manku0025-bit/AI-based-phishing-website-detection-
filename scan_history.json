@@ -1,0 +1,5780 @@
+[
+  {
+    "id": 105,
+    "username": "sumit_456",
+    "url": "https://www.ganpatuniversity.ac.in/",
+    "domain": "www.ganpatuniversity.ac.in",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 1.0,
+    "safety_score": 99.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 0.5,
+    "average_safety_score": 99.5,
+    "average_verdict": "SAFE",
+    "average_verdict_color": "safe",
+    "model_agreement_text": "3 of 3 Models Agreed (100% Alignment)",
+    "matching_count": 3,
+    "total_models": 3,
+    "agreement_pct": 100,
+    "confidence_label": "HIGH CONFIDENCE",
+    "confidence_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 1.0,
+        "safety_score": 99.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": 0.5,
+        "delta_str": "+0.5%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -0.5,
+        "delta_str": "-0.5%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 0.6,
+        "safety_score": 99.4,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": 0.1,
+        "delta_str": "+0.1%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Official Trusted TLD (.gov / .edu)",
+        "desc": "Domain belongs to an official government or educational extension."
+      },
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 35,
+      "num_dots": 3,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 3,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 1,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-11-28 11:54:14"
+  },
+  {
+    "id": 104,
+    "username": "sumit_456",
+    "url": "https://uhdmovies.ceo/",
+    "domain": "uhdmovies.ceo",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 37.0,
+    "safety_score": 63.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 46.1,
+    "average_safety_score": 53.9,
+    "average_verdict": "SUSPICIOUS",
+    "average_verdict_color": "warning",
+    "model_agreement_text": "0 of 3 Models Agreed (0% Alignment)",
+    "matching_count": 0,
+    "total_models": 3,
+    "agreement_pct": 0,
+    "confidence_label": "LOW CONFIDENCE",
+    "confidence_color": "danger",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 37.0,
+        "safety_score": 63.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -9.1,
+        "delta_str": "-9.1%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 100.0,
+        "safety_score": 0.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 53.9,
+        "delta_str": "+53.9%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 1.4,
+        "safety_score": 98.6,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -44.7,
+        "delta_str": "-44.7%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 22,
+      "num_dots": 1,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 3,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-11-28 11:53:25"
+  },
+  {
+    "id": 103,
+    "username": "sumit_456",
+    "url": "http://www.xyz-bank-login-verify.com/account/login?id=8923",
+    "domain": "www.xyz-bank-login-verify.com",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 98.0,
+    "safety_score": 2.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 99.1,
+    "average_safety_score": 0.9,
+    "average_verdict": "PHISHING",
+    "average_verdict_color": "danger",
+    "model_agreement_text": "3 of 3 Models Agreed (100% Alignment)",
+    "matching_count": 3,
+    "total_models": 3,
+    "agreement_pct": 100,
+    "confidence_label": "HIGH CONFIDENCE",
+    "confidence_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 98.0,
+        "safety_score": 2.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": -1.1,
+        "delta_str": "-1.1%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 100.0,
+        "safety_score": 0.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 0.9,
+        "delta_str": "+0.9%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 99.3,
+        "safety_score": 0.7,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 0.2,
+        "delta_str": "+0.2%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login, bank, account"
+      }
+    ],
+    "features": {
+      "url_length": 58,
+      "num_dots": 2,
+      "num_hyphens": 3,
+      "num_at": 0,
+      "num_question": 1,
+      "num_equal": 1,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 0,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 4,
+      "digit_ratio": 0.069,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [
+      "login",
+      "bank",
+      "account",
+      "verify"
+    ],
+    "timestamp": "2026-11-28 11:52:33"
+  },
+  {
+    "id": 102,
+    "username": "sumit_456",
+    "url": "https://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 0.0,
+    "safety_score": 100.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 0.7,
+    "average_safety_score": 99.3,
+    "average_verdict": "SAFE",
+    "average_verdict_color": "safe",
+    "model_agreement_text": "3 of 3 Models Agreed (100% Alignment)",
+    "matching_count": 3,
+    "total_models": 3,
+    "agreement_pct": 100,
+    "confidence_label": "HIGH CONFIDENCE",
+    "confidence_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -0.7,
+        "delta_str": "-0.7%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -0.7,
+        "delta_str": "-0.7%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 2.0,
+        "safety_score": 98.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": 1.3,
+        "delta_str": "+1.3%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 22,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-11-28 11:52:19"
+  },
+  {
+    "id": 101,
+    "username": "admin",
+    "url": "https://secure-login.example.test/account/verify https://account-alert.example.test/login/confirm https://security-check.example.test/password/reset https://billing-verify.example.test/account/update https://login-security.example.test/session/validate https://identity-check.example.test/user/verify https://password-reset.example.test/account/confirm https://secure-account.example.test/login/verify https://account-update.example.test/security/check https://verify-session.example.test/login/confirm https://security-alert.example.test/account/validate https://login-confirm.example.test/user/update https://billing-alert.example.test/payment/verify https://account-security.example.test/login/reset https://secure-verify.example.test/identity/check https://login-alert.example.test/account/confirm https://password-check.example.test/security/verify https://account-confirm.example.test/login/update https://identity-alert.example.test/user/validate https://secure-session.example.test/account/verify https://payment-security.example.test/billing/confirm https://login-validation.example.test/account/check https://account-warning.example.test/security/update https://verify-account.example.test/login/validate https://security-login.example.test/user/confirm https://secure-payment.example.test/billing/verify https://account-recovery.example.test/password/reset https://login-verification.example.test/session/check https://security-update.example.test/account/confirm https://identity-verification.example.test/user/login https://account-login.example.test/security/verify https://secure-billing.example.test/payment/update https://password-security.example.test/account/check https://login-required.example.test/user/verify https://account-validation.example.test/session/confirm https://security-confirm.example.test/login/update https://verify-identity.example.test/account/check https://payment-alert.example.test/billing/verify https://secure-session.example.test/user/login https://account-security.example.test/password/confirm https://login-check.example.test/account/validate https://security-warning.example.test/user/update https://verify-login.example.test/session/confirm https://account-alert.example.test/security/verify https://secure-account.example.test/password/reset https://identity-check.example.test/login/validate https://billing-security.example.test/payment/confirm https://login-update.example.test/account/verify https://account-verify.example.test/session/check https://security-required.example.test/user/login https://secure-login.example.test/password/update https://account-confirm.example.test/security/verify https://payment-verify.example.test/billing/check https://login-security.example.test/account/validate https://identity-alert.example.test/session/confirm https://secure-identity.example.test/user/verify https://account-warning.example.test/login/update https://password-alert.example.test/security/check https://billing-confirm.example.test/payment/verify https://verify-session.example.test/account/login https://security-check.example.test/user/confirm https://secure-account.example.test/identity/validate https://login-alert.example.test/password/update https://account-security.example.test/session/verify https://payment-check.example.test/billing/confirm https://identity-update.example.test/user/login https://secure-payment.example.test/account/verify https://login-confirm.example.test/security/check https://account-recovery.example.test/session/validate https://security-alert.example.test/password/reset https://verify-account.example.test/payment/confirm https://secure-billing.example.test/account/update https://login-validation.example.test/user/verify https://account-update.example.test/session/check https://identity-security.example.test/login/confirm https://password-verify.example.test/account/validate https://billing-warning.example.test/payment/update https://secure-session.example.test/security/verify https://account-alert.example.test/user/login https://login-required.example.test/password/confirm https://security-update.example.test/session/verify https://verify-identity.example.test/account/login https://payment-security.example.test/user/check https://secure-login.example.test/billing/confirm https://account-validation.example.test/security/update https://identity-check.example.test/password/verify https://login-security.example.test/payment/validate https://secure-account.example.test/session/confirm https://account-verify.example.test/security/login https://billing-alert.example.test/user/verify https://password-reset.example.test/account/check https://security-confirm.example.test/session/update https://verify-login.example.test/identity/confirm https://account-security.example.test/payment/verify https://secure-payment.example.test/login/check https://identity-alert.example.test/account/update https://login-check.example.test/security/confirm https://account-warning.example.test/user/validate https://secure-verify.example.test/password/login https://payment-alert.example.test/account/verify https://security-login.example.test/billing/check",
+    "domain": "secure-login.example.test",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 70.0,
+    "safety_score": 30.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 23.3,
+    "average_safety_score": 76.7,
+    "average_verdict": "SAFE",
+    "average_verdict_color": "safe",
+    "model_agreement_text": "2 of 3 Models Agreed (67% Alignment)",
+    "matching_count": 2,
+    "total_models": 3,
+    "agreement_pct": 67,
+    "confidence_label": "MEDIUM CONFIDENCE",
+    "confidence_color": "warning",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 70.0,
+        "safety_score": 30.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 46.7,
+        "delta_str": "+46.7%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -23.3,
+        "delta_str": "-23.3%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -23.3,
+        "delta_str": "-23.3%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "High-Risk / Phishing TLD (.test / .phish)",
+        "desc": "Domain uses a TLD extension (.test, .phish, .xyz) associated with phishing labs or untrusted sites."
+      },
+      {
+        "level": "warning",
+        "title": "Long URL Length",
+        "desc": "URL is 5151 characters long, which is common in obfuscated phishing links."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login, account, update"
+      }
+    ],
+    "features": {
+      "url_length": 5151,
+      "num_dots": 202,
+      "num_hyphens": 101,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 404,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 10,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 1
+    },
+    "keywords_found": [
+      "login",
+      "account",
+      "update",
+      "verify",
+      "verification",
+      "secure",
+      "security",
+      "password",
+      "confirm",
+      "test"
+    ],
+    "timestamp": "2026-11-28 11:38:24"
+  },
+  {
+    "id": 102,
+    "username": "sumit_456",
+    "url": "https://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 0.0,
+    "safety_score": 100.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 0.7,
+    "average_safety_score": 99.3,
+    "average_verdict": "SAFE",
+    "average_verdict_color": "safe",
+    "model_agreement_text": "3 of 3 Models Agreed (100% Alignment)",
+    "matching_count": 3,
+    "total_models": 3,
+    "agreement_pct": 100,
+    "confidence_label": "HIGH CONFIDENCE",
+    "confidence_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -0.7,
+        "delta_str": "-0.7%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -0.7,
+        "delta_str": "-0.7%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 2.0,
+        "safety_score": 98.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": 1.3,
+        "delta_str": "+1.3%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 22,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-11-27 12:41:13"
+  },
+  {
+    "id": 101,
+    "username": "sumit_456",
+    "url": "https://www.digitalgujarat.gov.in/loginapp/CitizenLogin.aspx",
+    "domain": "www.digitalgujarat.gov.in",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 2.0,
+    "safety_score": 98.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 1.0,
+    "average_safety_score": 99.0,
+    "average_verdict": "SAFE",
+    "average_verdict_color": "safe",
+    "model_agreement_text": "3 of 3 Models Agreed (100% Alignment)",
+    "matching_count": 3,
+    "total_models": 3,
+    "agreement_pct": 100,
+    "confidence_label": "HIGH CONFIDENCE",
+    "confidence_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 2.0,
+        "safety_score": 98.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": 1.0,
+        "delta_str": "+1.0%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -1.0,
+        "delta_str": "-1.0%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 0.9,
+        "safety_score": 99.1,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -0.1,
+        "delta_str": "-0.1%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Official Trusted TLD (.gov / .edu)",
+        "desc": "Domain belongs to an official government or educational extension."
+      },
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 60,
+      "num_dots": 4,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 1,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 1,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [
+      "login"
+    ],
+    "timestamp": "2026-11-27 12:14:00"
+  },
+  {
+    "id": 102,
+    "username": "sumit_456",
+    "url": "https://phishing-lab.test",
+    "domain": "phishing-lab.test",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 99.0,
+    "safety_score": 1.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 98.6,
+    "average_safety_score": 1.4,
+    "average_verdict": "PHISHING",
+    "average_verdict_color": "danger",
+    "model_agreement_text": "3 of 3 Models Agreed (100% Alignment)",
+    "matching_count": 3,
+    "total_models": 3,
+    "agreement_pct": 100,
+    "confidence_label": "HIGH CONFIDENCE",
+    "confidence_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 99.0,
+        "safety_score": 1.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 0.4,
+        "delta_str": "+0.4%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 100.0,
+        "safety_score": 0.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 1.4,
+        "delta_str": "+1.4%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 96.9,
+        "safety_score": 3.1,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": -1.7,
+        "delta_str": "-1.7%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "High-Risk / Phishing TLD (.test / .phish)",
+        "desc": "Domain uses a TLD extension (.test, .phish, .xyz) associated with phishing labs or untrusted sites."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: phish, phishing, test"
+      }
+    ],
+    "features": {
+      "url_length": 25,
+      "num_dots": 1,
+      "num_hyphens": 1,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 1
+    },
+    "keywords_found": [
+      "phish",
+      "phishing",
+      "test",
+      "lab"
+    ],
+    "timestamp": "2026-10-07 14:51:42"
+  },
+  {
+    "id": 101,
+    "username": "sumit_456",
+    "url": "https://phishing-lab.test",
+    "domain": "phishing-lab.test",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 99.0,
+    "safety_score": 1.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 98.6,
+    "average_safety_score": 1.4,
+    "average_verdict": "PHISHING",
+    "average_verdict_color": "danger",
+    "model_agreement_text": "3 of 3 Models Agreed (100% Alignment)",
+    "matching_count": 3,
+    "total_models": 3,
+    "agreement_pct": 100,
+    "confidence_label": "HIGH CONFIDENCE",
+    "confidence_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 99.0,
+        "safety_score": 1.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 0.4,
+        "delta_str": "+0.4%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 100.0,
+        "safety_score": 0.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 1.4,
+        "delta_str": "+1.4%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 96.9,
+        "safety_score": 3.1,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": -1.7,
+        "delta_str": "-1.7%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "High-Risk / Phishing TLD (.test / .phish)",
+        "desc": "Domain uses a TLD extension (.test, .phish, .xyz) associated with phishing labs or untrusted sites."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: phish, phishing, test"
+      }
+    ],
+    "features": {
+      "url_length": 25,
+      "num_dots": 1,
+      "num_hyphens": 1,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 1
+    },
+    "keywords_found": [
+      "phish",
+      "phishing",
+      "test",
+      "lab"
+    ],
+    "timestamp": "2026-10-07 14:49:51"
+  },
+  {
+    "id": 107,
+    "username": "sumit_456",
+    "url": "https://github.com/torvalds/linux",
+    "domain": "github.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 28.0,
+    "safety_score": 72.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 43.0,
+    "average_safety_score": 57.0,
+    "average_verdict": "SUSPICIOUS",
+    "average_verdict_color": "warning",
+    "model_agreement_text": "0 of 3 Models Agreed (0% Alignment)",
+    "matching_count": 0,
+    "total_models": 3,
+    "agreement_pct": 0,
+    "confidence_label": "LOW CONFIDENCE",
+    "confidence_color": "danger",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 28.0,
+        "safety_score": 72.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -15.0,
+        "delta_str": "-15.0%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 100.0,
+        "safety_score": 0.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 57.0,
+        "delta_str": "+57.0%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 1.0,
+        "safety_score": 99.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -42.0,
+        "delta_str": "-42.0%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 33,
+      "num_dots": 1,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-10-07 14:41:54"
+  },
+  {
+    "id": 106,
+    "username": "sumit_456",
+    "url": "https://github.com/torvalds/linux",
+    "domain": "github.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 28.0,
+    "safety_score": 72.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 43.0,
+    "average_safety_score": 57.0,
+    "average_verdict": "SUSPICIOUS",
+    "average_verdict_color": "warning",
+    "model_agreement_text": "0 of 3 Models Agreed (0% Alignment)",
+    "matching_count": 0,
+    "total_models": 3,
+    "agreement_pct": 0,
+    "confidence_label": "LOW CONFIDENCE",
+    "confidence_color": "danger",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 28.0,
+        "safety_score": 72.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -15.0,
+        "delta_str": "-15.0%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 100.0,
+        "safety_score": 0.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 57.0,
+        "delta_str": "+57.0%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 1.0,
+        "safety_score": 99.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -42.0,
+        "delta_str": "-42.0%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 33,
+      "num_dots": 1,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-10-07 14:39:40"
+  },
+  {
+    "id": 105,
+    "username": "sumit_456",
+    "url": "https://github.com/torvalds/linux",
+    "domain": "github.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 28.0,
+    "safety_score": 72.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 43.0,
+    "average_safety_score": 57.0,
+    "average_verdict": "SUSPICIOUS",
+    "average_verdict_color": "warning",
+    "model_agreement_text": "0 of 3 Models Agreed (0% Alignment)",
+    "matching_count": 0,
+    "total_models": 3,
+    "agreement_pct": 0,
+    "confidence_label": "LOW CONFIDENCE",
+    "confidence_color": "danger",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 28.0,
+        "safety_score": 72.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -15.0,
+        "delta_str": "-15.0%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 100.0,
+        "safety_score": 0.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 57.0,
+        "delta_str": "+57.0%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 1.0,
+        "safety_score": 99.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -42.0,
+        "delta_str": "-42.0%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 33,
+      "num_dots": 1,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-10-07 14:22:29"
+  },
+  {
+    "id": 104,
+    "username": "sumit_456",
+    "url": "https://www.marugujarat.in/",
+    "domain": "www.marugujarat.in",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 0.0,
+    "safety_score": 100.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 0.4,
+    "average_safety_score": 99.6,
+    "average_verdict": "SAFE",
+    "average_verdict_color": "safe",
+    "model_agreement_text": "3 of 3 Models Agreed (100% Alignment)",
+    "matching_count": 3,
+    "total_models": 3,
+    "agreement_pct": 100,
+    "confidence_label": "HIGH CONFIDENCE",
+    "confidence_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -0.4,
+        "delta_str": "-0.4%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -0.4,
+        "delta_str": "-0.4%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 1.2,
+        "safety_score": 98.8,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": 0.8,
+        "delta_str": "+0.8%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 27,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 3,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-10-07 14:18:33"
+  },
+  {
+    "id": 103,
+    "username": "sumit_456",
+    "url": "https://ssc.gov.in",
+    "domain": "ssc.gov.in",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 9.0,
+    "safety_score": 91.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 3.4,
+    "average_safety_score": 96.6,
+    "average_verdict": "SAFE",
+    "average_verdict_color": "safe",
+    "model_agreement_text": "3 of 3 Models Agreed (100% Alignment)",
+    "matching_count": 3,
+    "total_models": 3,
+    "agreement_pct": 100,
+    "confidence_label": "HIGH CONFIDENCE",
+    "confidence_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 9.0,
+        "safety_score": 91.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": 5.6,
+        "delta_str": "+5.6%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -3.4,
+        "delta_str": "-3.4%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 1.1,
+        "safety_score": 98.9,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -2.3,
+        "delta_str": "-2.3%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Official Trusted TLD (.gov / .edu)",
+        "desc": "Domain belongs to an official government or educational extension."
+      },
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 18,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 1,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-10-07 14:17:57"
+  },
+  {
+    "id": 102,
+    "username": "sumit_456",
+    "url": "https://phishing-lab.test",
+    "domain": "phishing-lab.test",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 99.0,
+    "safety_score": 1.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 98.6,
+    "average_safety_score": 1.4,
+    "average_verdict": "PHISHING",
+    "average_verdict_color": "danger",
+    "model_agreement_text": "3 of 3 Models Agreed (100% Alignment)",
+    "matching_count": 3,
+    "total_models": 3,
+    "agreement_pct": 100,
+    "confidence_label": "HIGH CONFIDENCE",
+    "confidence_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 99.0,
+        "safety_score": 1.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 0.4,
+        "delta_str": "+0.4%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 100.0,
+        "safety_score": 0.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 1.4,
+        "delta_str": "+1.4%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 96.9,
+        "safety_score": 3.1,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": -1.7,
+        "delta_str": "-1.7%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "High-Risk / Phishing TLD (.test / .phish)",
+        "desc": "Domain uses a TLD extension (.test, .phish, .xyz) associated with phishing labs or untrusted sites."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: phish, phishing, test"
+      }
+    ],
+    "features": {
+      "url_length": 25,
+      "num_dots": 1,
+      "num_hyphens": 1,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 1
+    },
+    "keywords_found": [
+      "phish",
+      "phishing",
+      "test",
+      "lab"
+    ],
+    "timestamp": "2026-10-07 14:15:36"
+  },
+  {
+    "id": 101,
+    "username": "manku0025",
+    "url": "https://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 0.0,
+    "safety_score": 100.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 0.7,
+    "average_safety_score": 99.3,
+    "average_verdict": "SAFE",
+    "average_verdict_color": "safe",
+    "model_agreement_text": "3 of 3 Models Agreed (100% Alignment)",
+    "matching_count": 3,
+    "total_models": 3,
+    "agreement_pct": 100,
+    "confidence_label": "HIGH CONFIDENCE",
+    "confidence_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -0.7,
+        "delta_str": "-0.7%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -0.7,
+        "delta_str": "-0.7%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 2.0,
+        "safety_score": 98.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": 1.3,
+        "delta_str": "+1.3%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 22,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-10-07 14:15:20"
+  },
+  {
+    "id": 101,
+    "username": "admin",
+    "url": "https://www.digitalgujarat.gov.in/",
+    "domain": "www.digitalgujarat.gov.in",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 1.0,
+    "safety_score": 99.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 0.5,
+    "average_safety_score": 99.5,
+    "average_verdict": "SAFE",
+    "average_verdict_color": "safe",
+    "model_agreement_text": "3 of 3 Models Agreed (100% Alignment)",
+    "matching_count": 3,
+    "total_models": 3,
+    "agreement_pct": 100,
+    "confidence_label": "HIGH CONFIDENCE",
+    "confidence_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 1.0,
+        "safety_score": 99.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": 0.5,
+        "delta_str": "+0.5%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -0.5,
+        "delta_str": "-0.5%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 0.6,
+        "safety_score": 99.4,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": 0.1,
+        "delta_str": "+0.1%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Official Trusted TLD (.gov / .edu)",
+        "desc": "Domain belongs to an official government or educational extension."
+      },
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 34,
+      "num_dots": 3,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 3,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 1,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-09-29 21:34:30"
+  },
+  {
+    "id": 101,
+    "username": "user",
+    "url": "https://www.digitalgujarat.gov.in/loginapp/CitizenLogin.aspx",
+    "domain": "www.digitalgujarat.gov.in",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 2.0,
+    "safety_score": 98.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 1.0,
+    "average_safety_score": 99.0,
+    "average_verdict": "SAFE",
+    "average_verdict_color": "safe",
+    "model_agreement_text": "3 of 3 Models Agreed (100% Alignment)",
+    "matching_count": 3,
+    "total_models": 3,
+    "agreement_pct": 100,
+    "confidence_label": "HIGH CONFIDENCE",
+    "confidence_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 2.0,
+        "safety_score": 98.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": 1.0,
+        "delta_str": "+1.0%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -1.0,
+        "delta_str": "-1.0%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 0.9,
+        "safety_score": 99.1,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -0.1,
+        "delta_str": "-0.1%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Official Trusted TLD (.gov / .edu)",
+        "desc": "Domain belongs to an official government or educational extension."
+      },
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 60,
+      "num_dots": 4,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 1,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 1,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [
+      "login"
+    ],
+    "timestamp": "2026-09-29 12:40:22"
+  },
+  {
+    "id": 108,
+    "username": "admin",
+    "url": "http://192.168.1.45/paypal/signin/verification.php",
+    "domain": "192.168.1.45",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 94.0,
+    "safety_score": 6.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 96.9,
+    "average_safety_score": 3.1,
+    "average_verdict": "PHISHING",
+    "average_verdict_color": "danger",
+    "model_agreement_text": "3 of 3 Models Agreed (100% Alignment)",
+    "matching_count": 3,
+    "total_models": 3,
+    "agreement_pct": 100,
+    "confidence_label": "HIGH CONFIDENCE",
+    "confidence_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 94.0,
+        "safety_score": 6.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": -2.9,
+        "delta_str": "-2.9%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 100.0,
+        "safety_score": 0.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 3.1,
+        "delta_str": "+3.1%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 96.8,
+        "safety_score": 3.2,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": -0.1,
+        "delta_str": "-0.1%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "Raw IP Address Used",
+        "desc": "The domain uses an IP address directly instead of a registered domain name."
+      },
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: signin, verification, paypal"
+      },
+      {
+        "level": "warning",
+        "title": "Multiple Subdomains",
+        "desc": "Found 2 subdomains, which can mask the true root domain."
+      }
+    ],
+    "features": {
+      "url_length": 50,
+      "num_dots": 4,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 5,
+      "has_ip": 1,
+      "has_https": 0,
+      "num_subdomains": 2,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 3,
+      "prefix_suffix": 0,
+      "num_digits": 9,
+      "digit_ratio": 0.18,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [
+      "signin",
+      "verification",
+      "paypal"
+    ],
+    "timestamp": "2026-08-21 14:38:26"
+  },
+  {
+    "id": 107,
+    "username": "admin",
+    "url": "https://www.digitalgujarat.gov.in/loginapp/CitizenLogin.aspx",
+    "domain": "www.digitalgujarat.gov.in",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 2.0,
+    "safety_score": 98.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 1.0,
+    "average_safety_score": 99.0,
+    "average_verdict": "SAFE",
+    "average_verdict_color": "safe",
+    "model_agreement_text": "3 of 3 Models Agreed (100% Alignment)",
+    "matching_count": 3,
+    "total_models": 3,
+    "agreement_pct": 100,
+    "confidence_label": "HIGH CONFIDENCE",
+    "confidence_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 2.0,
+        "safety_score": 98.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": 1.0,
+        "delta_str": "+1.0%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -1.0,
+        "delta_str": "-1.0%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 0.9,
+        "safety_score": 99.1,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -0.1,
+        "delta_str": "-0.1%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Official Trusted TLD (.gov / .edu)",
+        "desc": "Domain belongs to an official government or educational extension."
+      },
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 60,
+      "num_dots": 4,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 1,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 1,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [
+      "login"
+    ],
+    "timestamp": "2026-08-21 14:38:23"
+  },
+  {
+    "id": 106,
+    "username": "admin",
+    "url": "https://github.com/torvalds/linux",
+    "domain": "github.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 28.0,
+    "safety_score": 72.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 43.0,
+    "average_safety_score": 57.0,
+    "average_verdict": "SUSPICIOUS",
+    "average_verdict_color": "warning",
+    "model_agreement_text": "0 of 3 Models Agreed (0% Alignment)",
+    "matching_count": 0,
+    "total_models": 3,
+    "agreement_pct": 0,
+    "confidence_label": "LOW CONFIDENCE",
+    "confidence_color": "danger",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 28.0,
+        "safety_score": 72.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -15.0,
+        "delta_str": "-15.0%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 100.0,
+        "safety_score": 0.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 57.0,
+        "delta_str": "+57.0%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 1.0,
+        "safety_score": 99.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -42.0,
+        "delta_str": "-42.0%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 33,
+      "num_dots": 1,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-21 14:38:11"
+  },
+  {
+    "id": 105,
+    "username": "manku0025",
+    "url": "https://github.com/torvalds/linux",
+    "domain": "github.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 28.0,
+    "safety_score": 72.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 43.0,
+    "average_safety_score": 57.0,
+    "average_verdict": "SUSPICIOUS",
+    "average_verdict_color": "warning",
+    "model_agreement_text": "0 of 3 Models Agreed (0% Alignment)",
+    "matching_count": 0,
+    "total_models": 3,
+    "agreement_pct": 0,
+    "confidence_label": "LOW CONFIDENCE",
+    "confidence_color": "danger",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 28.0,
+        "safety_score": 72.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -15.0,
+        "delta_str": "-15.0%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 100.0,
+        "safety_score": 0.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 57.0,
+        "delta_str": "+57.0%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 1.0,
+        "safety_score": 99.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe",
+        "delta": -42.0,
+        "delta_str": "-42.0%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 33,
+      "num_dots": 1,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-21 14:33:20"
+  },
+  {
+    "id": 104,
+    "username": "manku0025",
+    "url": "https://phishing-lab.test",
+    "domain": "phishing-lab.test",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 99.0,
+    "safety_score": 1.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 98.6,
+    "average_safety_score": 1.4,
+    "average_verdict": "PHISHING",
+    "average_verdict_color": "danger",
+    "model_agreement_text": "3 of 3 Models Agreed (100% Alignment)",
+    "matching_count": 3,
+    "total_models": 3,
+    "agreement_pct": 100,
+    "confidence_label": "HIGH CONFIDENCE",
+    "confidence_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 99.0,
+        "safety_score": 1.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 0.4,
+        "delta_str": "+0.4%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 100.0,
+        "safety_score": 0.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 1.4,
+        "delta_str": "+1.4%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 96.9,
+        "safety_score": 3.1,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": -1.7,
+        "delta_str": "-1.7%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "High-Risk / Phishing TLD (.test / .phish)",
+        "desc": "Domain uses a TLD extension (.test, .phish, .xyz) associated with phishing labs or untrusted sites."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: phish, phishing, test"
+      }
+    ],
+    "features": {
+      "url_length": 25,
+      "num_dots": 1,
+      "num_hyphens": 1,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 1
+    },
+    "keywords_found": [
+      "phish",
+      "phishing",
+      "test",
+      "lab"
+    ],
+    "timestamp": "2026-08-21 14:29:22"
+  },
+  {
+    "id": 103,
+    "username": "manku0025",
+    "url": "http://192.168.1.45/paypal/signin/verification.php",
+    "domain": "192.168.1.45",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 94.0,
+    "safety_score": 6.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 96.9,
+    "average_safety_score": 3.1,
+    "average_verdict": "PHISHING",
+    "average_verdict_color": "danger",
+    "model_agreement_text": "3 of 3 Models Agreed (100% Alignment)",
+    "matching_count": 3,
+    "total_models": 3,
+    "agreement_pct": 100,
+    "confidence_label": "HIGH CONFIDENCE",
+    "confidence_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 94.0,
+        "safety_score": 6.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": -2.9,
+        "delta_str": "-2.9%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 100.0,
+        "safety_score": 0.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 3.1,
+        "delta_str": "+3.1%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 96.8,
+        "safety_score": 3.2,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": -0.1,
+        "delta_str": "-0.1%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "Raw IP Address Used",
+        "desc": "The domain uses an IP address directly instead of a registered domain name."
+      },
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: signin, verification, paypal"
+      },
+      {
+        "level": "warning",
+        "title": "Multiple Subdomains",
+        "desc": "Found 2 subdomains, which can mask the true root domain."
+      }
+    ],
+    "features": {
+      "url_length": 50,
+      "num_dots": 4,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 5,
+      "has_ip": 1,
+      "has_https": 0,
+      "num_subdomains": 2,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 3,
+      "prefix_suffix": 0,
+      "num_digits": 9,
+      "digit_ratio": 0.18,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [
+      "signin",
+      "verification",
+      "paypal"
+    ],
+    "timestamp": "2026-08-21 14:26:43"
+  },
+  {
+    "id": 102,
+    "username": "manku0025",
+    "url": "https://phishing-lab.test",
+    "domain": "phishing-lab.test",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 99.0,
+    "safety_score": 1.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 98.6,
+    "average_safety_score": 1.4,
+    "average_verdict": "PHISHING",
+    "average_verdict_color": "danger",
+    "model_agreement_text": "3 of 3 Models Agreed (100% Alignment)",
+    "matching_count": 3,
+    "total_models": 3,
+    "agreement_pct": 100,
+    "confidence_label": "HIGH CONFIDENCE",
+    "confidence_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 99.0,
+        "safety_score": 1.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 0.4,
+        "delta_str": "+0.4%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 100.0,
+        "safety_score": 0.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 1.4,
+        "delta_str": "+1.4%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 96.9,
+        "safety_score": 3.1,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": -1.7,
+        "delta_str": "-1.7%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "High-Risk / Phishing TLD (.test / .phish)",
+        "desc": "Domain uses a TLD extension (.test, .phish, .xyz) associated with phishing labs or untrusted sites."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: phish, phishing, test"
+      }
+    ],
+    "features": {
+      "url_length": 25,
+      "num_dots": 1,
+      "num_hyphens": 1,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 1
+    },
+    "keywords_found": [
+      "phish",
+      "phishing",
+      "test",
+      "lab"
+    ],
+    "timestamp": "2026-08-21 14:25:21"
+  },
+  {
+    "id": 101,
+    "username": "manku0025",
+    "url": "http://www.xyz-bank-login-verify.com/account/login?id=8923",
+    "domain": "www.xyz-bank-login-verify.com",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 98.0,
+    "safety_score": 2.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 99.1,
+    "average_safety_score": 0.9,
+    "average_verdict": "PHISHING",
+    "average_verdict_color": "danger",
+    "model_agreement_text": "3 of 3 Models Agreed (100% Alignment)",
+    "matching_count": 3,
+    "total_models": 3,
+    "agreement_pct": 100,
+    "confidence_label": "HIGH CONFIDENCE",
+    "confidence_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 98.0,
+        "safety_score": 2.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": -1.1,
+        "delta_str": "-1.1%"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 100.0,
+        "safety_score": 0.0,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 0.9,
+        "delta_str": "+0.9%"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 99.3,
+        "safety_score": 0.7,
+        "verdict": "PHISHING",
+        "verdict_color": "danger",
+        "delta": 0.2,
+        "delta_str": "+0.2%"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login, bank, account"
+      }
+    ],
+    "features": {
+      "url_length": 58,
+      "num_dots": 2,
+      "num_hyphens": 3,
+      "num_at": 0,
+      "num_question": 1,
+      "num_equal": 1,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 0,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 4,
+      "digit_ratio": 0.069,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [
+      "login",
+      "bank",
+      "account",
+      "verify"
+    ],
+    "timestamp": "2026-08-21 14:23:18"
+  },
+  {
+    "id": 101,
+    "username": "manku0025",
+    "url": "https://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 0.0,
+    "safety_score": 100.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 0.7,
+    "average_safety_score": 99.3,
+    "average_verdict": "SAFE",
+    "average_verdict_color": "safe",
+    "model_agreement_text": "3 of 3 Models Agreed (100% Alignment)",
+    "matching_count": 3,
+    "total_models": 3,
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 2.0,
+        "safety_score": 98.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 22,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-21 14:20:46"
+  },
+  {
+    "id": 102,
+    "username": "manku0025",
+    "url": "https://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 0.0,
+    "safety_score": 100.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 0.7,
+    "average_safety_score": 99.3,
+    "average_verdict": "SAFE",
+    "average_verdict_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 2.0,
+        "safety_score": 98.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 22,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-21 14:18:01"
+  },
+  {
+    "id": 101,
+    "username": "manku0025",
+    "url": "https://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 0.0,
+    "safety_score": 100.0,
+    "model_used": "Random Forest",
+    "average_risk_score": 0.7,
+    "average_safety_score": 99.3,
+    "average_verdict": "SAFE",
+    "average_verdict_color": "safe",
+    "all_models_breakdown": [
+      {
+        "model_name": "Random Forest",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe"
+      },
+      {
+        "model_name": "Decision Tree",
+        "phishing_risk_score": 0.0,
+        "safety_score": 100.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe"
+      },
+      {
+        "model_name": "Logistic Regression",
+        "phishing_risk_score": 2.0,
+        "safety_score": 98.0,
+        "verdict": "SAFE",
+        "verdict_color": "safe"
+      }
+    ],
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 22,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-21 14:17:57"
+  },
+  {
+    "id": 101,
+    "username": "user",
+    "url": "https://phishing-lab.test",
+    "domain": "phishing-lab.test",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 96.9,
+    "safety_score": 3.1,
+    "model_used": "Logistic Regression",
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "High-Risk / Phishing TLD (.test / .phish)",
+        "desc": "Domain uses a TLD extension (.test, .phish, .xyz) associated with phishing labs or untrusted sites."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: phish, phishing, test"
+      }
+    ],
+    "features": {
+      "url_length": 25,
+      "num_dots": 1,
+      "num_hyphens": 1,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 1
+    },
+    "keywords_found": [
+      "phish",
+      "phishing",
+      "test",
+      "lab"
+    ],
+    "timestamp": "2026-08-18 10:49:09"
+  },
+  {
+    "id": 100,
+    "username": "user",
+    "url": "https://phishing-lab.test",
+    "domain": "phishing-lab.test",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 99.0,
+    "safety_score": 1.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "High-Risk / Phishing TLD (.test / .phish)",
+        "desc": "Domain uses a TLD extension (.test, .phish, .xyz) associated with phishing labs or untrusted sites."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: phish, phishing, test"
+      }
+    ],
+    "features": {
+      "url_length": 25,
+      "num_dots": 1,
+      "num_hyphens": 1,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 1
+    },
+    "keywords_found": [
+      "phish",
+      "phishing",
+      "test",
+      "lab"
+    ],
+    "timestamp": "2026-08-18 10:49:00"
+  },
+  {
+    "id": 99,
+    "username": "user",
+    "url": "https://www.flipkart.com",
+    "domain": "www.flipkart.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 3.4,
+    "safety_score": 96.6,
+    "model_used": "Logistic Regression",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 24,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-18 09:53:11"
+  },
+  {
+    "id": 98,
+    "username": "user",
+    "url": "https://www.flipkart.com",
+    "domain": "www.flipkart.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 0.0,
+    "safety_score": 100.0,
+    "model_used": "Decision Tree",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 24,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-18 09:53:06"
+  },
+  {
+    "id": 97,
+    "username": "user",
+    "url": "https://www.flipkart.com",
+    "domain": "www.flipkart.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 0.3,
+    "safety_score": 99.7,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 24,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-18 09:53:01"
+  },
+  {
+    "id": 96,
+    "username": "admin",
+    "url": "https://secure-index-manager--wynjones2017.replit.app/...",
+    "domain": "secure-index-manager--wynjones2017.replit.app",
+    "verdict": "SUSPICIOUS",
+    "verdict_label": "Suspicious Domain / Potential Risk",
+    "verdict_color": "warning",
+    "phishing_risk_score": 69.7,
+    "safety_score": 30.3,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: secure"
+      }
+    ],
+    "features": {
+      "url_length": 57,
+      "num_dots": 5,
+      "num_hyphens": 4,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 3,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 1,
+      "prefix_suffix": 1,
+      "num_digits": 4,
+      "digit_ratio": 0.0702,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [
+      "secure"
+    ],
+    "timestamp": "2026-08-18 09:47:35"
+  },
+  {
+    "id": 95,
+    "username": "admin",
+    "url": "https://hanmi-bank.co.com/?__cf_chl_rt_tk=21Nej7jBYjePi..wy8MQ_CQGyu7y...",
+    "domain": "hanmi-bank.co.com",
+    "verdict": "SUSPICIOUS",
+    "verdict_label": "Suspicious Domain / Potential Risk",
+    "verdict_color": "warning",
+    "phishing_risk_score": 58.7,
+    "safety_score": 41.3,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: bank"
+      }
+    ],
+    "features": {
+      "url_length": 73,
+      "num_dots": 7,
+      "num_hyphens": 1,
+      "num_at": 0,
+      "num_question": 1,
+      "num_equal": 1,
+      "num_slash": 3,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 1,
+      "prefix_suffix": 1,
+      "num_digits": 5,
+      "digit_ratio": 0.0685,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [
+      "bank"
+    ],
+    "timestamp": "2026-08-18 09:47:03"
+  },
+  {
+    "id": 94,
+    "username": "admin",
+    "url": "https://seguryty-cred-miles-2026--segurity5445.replit.app/...",
+    "domain": "seguryty-cred-miles-2026--segurity5445.replit.app",
+    "verdict": "SUSPICIOUS",
+    "verdict_label": "Suspicious Domain / Potential Risk",
+    "verdict_color": "warning",
+    "phishing_risk_score": 61.7,
+    "safety_score": 38.3,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      }
+    ],
+    "features": {
+      "url_length": 61,
+      "num_dots": 5,
+      "num_hyphens": 5,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 3,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 1,
+      "num_digits": 8,
+      "digit_ratio": 0.1311,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-18 09:46:17"
+  },
+  {
+    "id": 93,
+    "username": "admin",
+    "url": "https://verify-account-security.example.test/session/confirm",
+    "domain": "verify-account-security.example.test",
+    "verdict": "SUSPICIOUS",
+    "verdict_label": "Suspicious Domain / Potential Risk",
+    "verdict_color": "warning",
+    "phishing_risk_score": 64.3,
+    "safety_score": 35.7,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "High-Risk / Phishing TLD (.test / .phish)",
+        "desc": "Domain uses a TLD extension (.test, .phish, .xyz) associated with phishing labs or untrusted sites."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: account, verify, security"
+      }
+    ],
+    "features": {
+      "url_length": 60,
+      "num_dots": 2,
+      "num_hyphens": 2,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 5,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 1
+    },
+    "keywords_found": [
+      "account",
+      "verify",
+      "security",
+      "confirm",
+      "test"
+    ],
+    "timestamp": "2026-08-18 09:43:48"
+  },
+  {
+    "id": 92,
+    "username": "admin",
+    "url": "https://security-alert.example.test/account/validate",
+    "domain": "security-alert.example.test",
+    "verdict": "SUSPICIOUS",
+    "verdict_label": "Suspicious Domain / Potential Risk",
+    "verdict_color": "warning",
+    "phishing_risk_score": 60.0,
+    "safety_score": 40.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "High-Risk / Phishing TLD (.test / .phish)",
+        "desc": "Domain uses a TLD extension (.test, .phish, .xyz) associated with phishing labs or untrusted sites."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: account, security, test"
+      }
+    ],
+    "features": {
+      "url_length": 52,
+      "num_dots": 2,
+      "num_hyphens": 1,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 3,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 1
+    },
+    "keywords_found": [
+      "account",
+      "security",
+      "test"
+    ],
+    "timestamp": "2026-08-18 09:42:26"
+  },
+  {
+    "id": 91,
+    "username": "admin",
+    "url": "https://secure-login.example.test/account/verify https://account-alert.example.test/login/confirm https://security-check.example.test/password/reset https://billing-verify.example.test/account/update https://login-security.example.test/session/validate https://identity-check.example.test/user/verify https://password-reset.example.test/account/confirm https://secure-account.example.test/login/verify https://account-update.example.test/security/check https://verify-session.example.test/login/confirm https://security-alert.example.test/account/validate https://login-confirm.example.test/user/update https://billing-alert.example.test/payment/verify https://account-security.example.test/login/reset https://secure-verify.example.test/identity/check https://login-alert.example.test/account/confirm https://password-check.example.test/security/verify https://account-confirm.example.test/login/update https://identity-alert.example.test/user/validate https://secure-session.example.test/account/verify https://payment-security.example.test/billing/confirm https://login-validation.example.test/account/check https://account-warning.example.test/security/update https://verify-account.example.test/login/validate https://security-login.example.test/user/confirm https://secure-payment.example.test/billing/verify https://account-recovery.example.test/password/reset https://login-verification.example.test/session/check https://security-update.example.test/account/confirm https://identity-verification.example.test/user/login https://account-login.example.test/security/verify https://secure-billing.example.test/payment/update https://password-security.example.test/account/check https://login-required.example.test/user/verify https://account-validation.example.test/session/confirm https://security-confirm.example.test/login/update https://verify-identity.example.test/account/check https://payment-alert.example.test/billing/verify https://secure-session.example.test/user/login https://account-security.example.test/password/confirm https://login-check.example.test/account/validate https://security-warning.example.test/user/update https://verify-login.example.test/session/confirm https://account-alert.example.test/security/verify https://secure-account.example.test/password/reset https://identity-check.example.test/login/validate https://billing-security.example.test/payment/confirm https://login-update.example.test/account/verify https://account-verify.example.test/session/check https://security-required.example.test/user/login https://secure-login.example.test/password/update https://account-confirm.example.test/security/verify https://payment-verify.example.test/billing/check https://login-security.example.test/account/validate https://identity-alert.example.test/session/confirm https://secure-identity.example.test/user/verify https://account-warning.example.test/login/update https://password-alert.example.test/security/check https://billing-confirm.example.test/payment/verify https://verify-session.example.test/account/login https://security-check.example.test/user/confirm https://secure-account.example.test/identity/validate https://login-alert.example.test/password/update https://account-security.example.test/session/verify https://payment-check.example.test/billing/confirm https://identity-update.example.test/user/login https://secure-payment.example.test/account/verify https://login-confirm.example.test/security/check https://account-recovery.example.test/session/validate https://security-alert.example.test/password/reset https://verify-account.example.test/payment/confirm https://secure-billing.example.test/account/update https://login-validation.example.test/user/verify https://account-update.example.test/session/check https://identity-security.example.test/login/confirm https://password-verify.example.test/account/validate https://billing-warning.example.test/payment/update https://secure-session.example.test/security/verify https://account-alert.example.test/user/login https://login-required.example.test/password/confirm https://security-update.example.test/session/verify https://verify-identity.example.test/account/login https://payment-security.example.test/user/check https://secure-login.example.test/billing/confirm https://account-validation.example.test/security/update https://identity-check.example.test/password/verify https://login-security.example.test/payment/validate https://secure-account.example.test/session/confirm https://account-verify.example.test/security/login https://billing-alert.example.test/user/verify https://password-reset.example.test/account/check https://security-confirm.example.test/session/update https://verify-login.example.test/identity/confirm https://account-security.example.test/payment/verify https://secure-payment.example.test/login/check https://identity-alert.example.test/account/update https://login-check.example.test/security/confirm https://account-warning.example.test/user/validate https://secure-verify.example.test/password/login https://payment-alert.example.test/account/verify https://security-login.example.test/billing/check",
+    "domain": "secure-login.example.test",
+    "verdict": "SUSPICIOUS",
+    "verdict_label": "Suspicious Domain / Potential Risk",
+    "verdict_color": "warning",
+    "phishing_risk_score": 68.7,
+    "safety_score": 31.3,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "High-Risk / Phishing TLD (.test / .phish)",
+        "desc": "Domain uses a TLD extension (.test, .phish, .xyz) associated with phishing labs or untrusted sites."
+      },
+      {
+        "level": "warning",
+        "title": "Long URL Length",
+        "desc": "URL is 5151 characters long, which is common in obfuscated phishing links."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login, account, update"
+      }
+    ],
+    "features": {
+      "url_length": 5151,
+      "num_dots": 202,
+      "num_hyphens": 101,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 404,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 10,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 1
+    },
+    "keywords_found": [
+      "login",
+      "account",
+      "update",
+      "verify",
+      "verification",
+      "secure",
+      "security",
+      "password",
+      "confirm",
+      "test"
+    ],
+    "timestamp": "2026-08-18 09:42:00"
+  },
+  {
+    "id": 90,
+    "username": "user",
+    "url": "https://phishing-lab.test",
+    "domain": "phishing-lab.test",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 88.5,
+    "safety_score": 11.5,
+    "model_used": "Logistic Regression",
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "High-Risk / Phishing TLD (.test / .phish)",
+        "desc": "Domain uses a TLD extension (.test, .phish, .xyz) associated with phishing labs or untrusted sites."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: phish, phishing, test"
+      }
+    ],
+    "features": {
+      "url_length": 25,
+      "num_dots": 1,
+      "num_hyphens": 1,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 1
+    },
+    "keywords_found": [
+      "phish",
+      "phishing",
+      "test",
+      "lab"
+    ],
+    "timestamp": "2026-08-18 08:57:58"
+  },
+  {
+    "id": 89,
+    "username": "user",
+    "url": "https://phishing-lab.test",
+    "domain": "phishing-lab.test",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 100.0,
+    "safety_score": 0.0,
+    "model_used": "Decision Tree",
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "High-Risk / Phishing TLD (.test / .phish)",
+        "desc": "Domain uses a TLD extension (.test, .phish, .xyz) associated with phishing labs or untrusted sites."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: phish, phishing, test"
+      }
+    ],
+    "features": {
+      "url_length": 25,
+      "num_dots": 1,
+      "num_hyphens": 1,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 1
+    },
+    "keywords_found": [
+      "phish",
+      "phishing",
+      "test",
+      "lab"
+    ],
+    "timestamp": "2026-08-18 08:57:47"
+  },
+  {
+    "id": 88,
+    "username": "user",
+    "url": "https://phishing-lab.test",
+    "domain": "phishing-lab.test",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 77.0,
+    "safety_score": 23.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "High-Risk / Phishing TLD (.test / .phish)",
+        "desc": "Domain uses a TLD extension (.test, .phish, .xyz) associated with phishing labs or untrusted sites."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: phish, phishing, test"
+      }
+    ],
+    "features": {
+      "url_length": 25,
+      "num_dots": 1,
+      "num_hyphens": 1,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 1
+    },
+    "keywords_found": [
+      "phish",
+      "phishing",
+      "test",
+      "lab"
+    ],
+    "timestamp": "2026-08-18 08:57:41"
+  },
+  {
+    "id": 87,
+    "username": "user",
+    "url": "http://202.131.126.214/login/index.php",
+    "domain": "202.131.126.214",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 94.8,
+    "safety_score": 5.2,
+    "model_used": "Logistic Regression",
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "Raw IP Address Used",
+        "desc": "The domain uses an IP address directly instead of a registered domain name."
+      },
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login"
+      },
+      {
+        "level": "warning",
+        "title": "Multiple Subdomains",
+        "desc": "Found 2 subdomains, which can mask the true root domain."
+      }
+    ],
+    "features": {
+      "url_length": 38,
+      "num_dots": 4,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 1,
+      "has_https": 0,
+      "num_subdomains": 2,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 1,
+      "prefix_suffix": 0,
+      "num_digits": 12,
+      "digit_ratio": 0.3158,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [
+      "login"
+    ],
+    "timestamp": "2026-08-18 08:51:44"
+  },
+  {
+    "id": 86,
+    "username": "user",
+    "url": "http://202.131.126.214/login/index.php",
+    "domain": "202.131.126.214",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 100.0,
+    "safety_score": 0.0,
+    "model_used": "Decision Tree",
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "Raw IP Address Used",
+        "desc": "The domain uses an IP address directly instead of a registered domain name."
+      },
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login"
+      },
+      {
+        "level": "warning",
+        "title": "Multiple Subdomains",
+        "desc": "Found 2 subdomains, which can mask the true root domain."
+      }
+    ],
+    "features": {
+      "url_length": 38,
+      "num_dots": 4,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 1,
+      "has_https": 0,
+      "num_subdomains": 2,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 1,
+      "prefix_suffix": 0,
+      "num_digits": 12,
+      "digit_ratio": 0.3158,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [
+      "login"
+    ],
+    "timestamp": "2026-08-18 08:51:39"
+  },
+  {
+    "id": 85,
+    "username": "user",
+    "url": "http://202.131.126.214/login/index.php",
+    "domain": "202.131.126.214",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 87.0,
+    "safety_score": 13.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "Raw IP Address Used",
+        "desc": "The domain uses an IP address directly instead of a registered domain name."
+      },
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login"
+      },
+      {
+        "level": "warning",
+        "title": "Multiple Subdomains",
+        "desc": "Found 2 subdomains, which can mask the true root domain."
+      }
+    ],
+    "features": {
+      "url_length": 38,
+      "num_dots": 4,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 1,
+      "has_https": 0,
+      "num_subdomains": 2,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 1,
+      "prefix_suffix": 0,
+      "num_digits": 12,
+      "digit_ratio": 0.3158,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 0
+    },
+    "keywords_found": [
+      "login"
+    ],
+    "timestamp": "2026-08-18 08:51:18"
+  },
+  {
+    "id": 84,
+    "username": "user",
+    "url": "https://phishing-lab.test",
+    "domain": "phishing-lab.test",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 88.5,
+    "safety_score": 11.5,
+    "model_used": "Logistic Regression",
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "High-Risk / Phishing TLD (.test / .phish)",
+        "desc": "Domain uses a TLD extension (.test, .phish, .xyz) associated with phishing labs or untrusted sites."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: phish, phishing, test"
+      }
+    ],
+    "features": {
+      "url_length": 25,
+      "num_dots": 1,
+      "num_hyphens": 1,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 1
+    },
+    "keywords_found": [
+      "phish",
+      "phishing",
+      "test",
+      "lab"
+    ],
+    "timestamp": "2026-08-18 08:43:14"
+  },
+  {
+    "id": 83,
+    "username": "user",
+    "url": "https://phishing-lab.test",
+    "domain": "phishing-lab.test",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 77.0,
+    "safety_score": 23.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "High-Risk / Phishing TLD (.test / .phish)",
+        "desc": "Domain uses a TLD extension (.test, .phish, .xyz) associated with phishing labs or untrusted sites."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: phish, phishing, test"
+      }
+    ],
+    "features": {
+      "url_length": 25,
+      "num_dots": 1,
+      "num_hyphens": 1,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0,
+      "is_suspicious_tld": 1
+    },
+    "keywords_found": [
+      "phish",
+      "phishing",
+      "test",
+      "lab"
+    ],
+    "timestamp": "2026-08-18 08:43:07"
+  },
+  {
+    "id": 82,
+    "username": "user",
+    "url": "https://phishing-lab.test",
+    "domain": "phishing-lab.test",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 100.0,
+    "safety_score": 0.0,
+    "model_used": "Decision Tree",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      }
+    ],
+    "features": {
+      "url_length": 25,
+      "num_dots": 1,
+      "num_hyphens": 1,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-18 08:40:47"
+  },
+  {
+    "id": 81,
+    "username": "user",
+    "url": "https://phishing-lab.test",
+    "domain": "phishing-lab.test",
+    "verdict": "SUSPICIOUS",
+    "verdict_label": "Suspicious Domain / Potential Risk",
+    "verdict_color": "warning",
+    "phishing_risk_score": 48.0,
+    "safety_score": 52.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      }
+    ],
+    "features": {
+      "url_length": 25,
+      "num_dots": 1,
+      "num_hyphens": 1,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-18 08:39:41"
+  },
+  {
+    "id": 80,
+    "username": "user",
+    "url": "https://phishing-lab.test",
+    "domain": "phishing-lab.test",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 28.5,
+    "safety_score": 71.5,
+    "model_used": "Logistic Regression",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      }
+    ],
+    "features": {
+      "url_length": 25,
+      "num_dots": 1,
+      "num_hyphens": 1,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-18 08:39:20"
+  },
+  {
+    "id": 79,
+    "username": "user",
+    "url": "https://phishing-lab.test",
+    "domain": "phishing-lab.test",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 100.0,
+    "safety_score": 0.0,
+    "model_used": "Decision Tree",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      }
+    ],
+    "features": {
+      "url_length": 25,
+      "num_dots": 1,
+      "num_hyphens": 1,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-18 08:39:15"
+  },
+  {
+    "id": 78,
+    "username": "user",
+    "url": "https://phishing-lab.test",
+    "domain": "phishing-lab.test",
+    "verdict": "SUSPICIOUS",
+    "verdict_label": "Suspicious Domain / Potential Risk",
+    "verdict_color": "warning",
+    "phishing_risk_score": 48.0,
+    "safety_score": 52.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      }
+    ],
+    "features": {
+      "url_length": 25,
+      "num_dots": 1,
+      "num_hyphens": 1,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-18 08:39:09"
+  },
+  {
+    "id": 77,
+    "username": "admin",
+    "url": "https://www.digitalgujarat.gov.in/loginapp/CitizenLogin.aspx",
+    "domain": "www.digitalgujarat.gov.in",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 3.0,
+    "safety_score": 97.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Official Trusted TLD (.gov / .edu)",
+        "desc": "Domain belongs to an official government or educational extension."
+      },
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 60,
+      "num_dots": 4,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 1,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 1
+    },
+    "keywords_found": [
+      "login"
+    ],
+    "timestamp": "2026-08-18 08:37:15"
+  },
+  {
+    "id": 76,
+    "username": "admin",
+    "url": "https://www.digitalgujarat.gov.in/loginapp/CitizenLogin.aspx",
+    "domain": "www.digitalgujarat.gov.in",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 3.0,
+    "safety_score": 97.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Official Trusted TLD (.gov / .edu)",
+        "desc": "Domain belongs to an official government or educational extension."
+      },
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 60,
+      "num_dots": 4,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 1,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 1
+    },
+    "keywords_found": [
+      "login"
+    ],
+    "timestamp": "2026-08-18 08:37:13"
+  },
+  {
+    "id": 75,
+    "username": "user",
+    "url": "https://github.com/torvalds/linux",
+    "domain": "github.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 17.0,
+    "safety_score": 83.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 33,
+      "num_dots": 1,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-17 12:26:05"
+  },
+  {
+    "id": 74,
+    "url": "http://202.131.126.214/login/index.php",
+    "domain": "202.131.126.214",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 87.0,
+    "safety_score": 13.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "Raw IP Address Used",
+        "desc": "The domain uses an IP address directly instead of a registered domain name."
+      },
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login"
+      },
+      {
+        "level": "warning",
+        "title": "Multiple Subdomains",
+        "desc": "Found 2 subdomains, which can mask the true root domain."
+      }
+    ],
+    "features": {
+      "url_length": 38,
+      "num_dots": 4,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 1,
+      "has_https": 0,
+      "num_subdomains": 2,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 1,
+      "prefix_suffix": 0,
+      "num_digits": 12,
+      "digit_ratio": 0.3158,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [
+      "login"
+    ],
+    "timestamp": "2026-08-12 14:42:09"
+  },
+  {
+    "id": 73,
+    "url": "http://202.131.126.214/login/index.php",
+    "domain": "202.131.126.214",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 87.0,
+    "safety_score": 13.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "Raw IP Address Used",
+        "desc": "The domain uses an IP address directly instead of a registered domain name."
+      },
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login"
+      },
+      {
+        "level": "warning",
+        "title": "Multiple Subdomains",
+        "desc": "Found 2 subdomains, which can mask the true root domain."
+      }
+    ],
+    "features": {
+      "url_length": 38,
+      "num_dots": 4,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 1,
+      "has_https": 0,
+      "num_subdomains": 2,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 1,
+      "prefix_suffix": 0,
+      "num_digits": 12,
+      "digit_ratio": 0.3158,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [
+      "login"
+    ],
+    "timestamp": "2026-08-12 14:34:09"
+  },
+  {
+    "id": 72,
+    "url": "https://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 0.0,
+    "safety_score": 100.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 22,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-12 14:30:28"
+  },
+  {
+    "id": 71,
+    "url": "https://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 0.0,
+    "safety_score": 100.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 22,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-12 14:29:29"
+  },
+  {
+    "id": 70,
+    "url": "https://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 0.0,
+    "safety_score": 100.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 22,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-12 14:12:05"
+  },
+  {
+    "id": 69,
+    "url": "https://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 0.0,
+    "safety_score": 100.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 22,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-12 13:57:08"
+  },
+  {
+    "id": 68,
+    "url": "https://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 0.0,
+    "safety_score": 100.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 22,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-12 13:22:28"
+  },
+  {
+    "id": 67,
+    "url": "https://chatgpt.com/c/6a75ee68-ab60-83ee-a4ea-6aa4a8607654",
+    "domain": "chatgpt.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 31.0,
+    "safety_score": 69.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 58,
+      "num_dots": 1,
+      "num_hyphens": 4,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 19,
+      "digit_ratio": 0.3276,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-12 13:21:25"
+  },
+  {
+    "id": 66,
+    "url": "https://appleid.apple.com.login-verify-account-security.info/",
+    "domain": "appleid.apple.com.login-verify-account-security.info",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 77.0,
+    "safety_score": 23.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login, account, verify"
+      },
+      {
+        "level": "warning",
+        "title": "Multiple Subdomains",
+        "desc": "Found 3 subdomains, which can mask the true root domain."
+      }
+    ],
+    "features": {
+      "url_length": 61,
+      "num_dots": 4,
+      "num_hyphens": 3,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 3,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 3,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [
+      "login",
+      "account",
+      "verify",
+      "security"
+    ],
+    "timestamp": "2026-08-11 09:36:03"
+  },
+  {
+    "id": 65,
+    "url": "https://appleid.apple.com.login-verify-account-security.info/",
+    "domain": "appleid.apple.com.login-verify-account-security.info",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 95.6,
+    "safety_score": 4.4,
+    "model_used": "Logistic Regression",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login, account, verify"
+      },
+      {
+        "level": "warning",
+        "title": "Multiple Subdomains",
+        "desc": "Found 3 subdomains, which can mask the true root domain."
+      }
+    ],
+    "features": {
+      "url_length": 61,
+      "num_dots": 4,
+      "num_hyphens": 3,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 3,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 3,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [
+      "login",
+      "account",
+      "verify",
+      "security"
+    ],
+    "timestamp": "2026-08-10 20:28:20"
+  },
+  {
+    "id": 64,
+    "url": "https://appleid.apple.com.login-verify-account-security.info/",
+    "domain": "appleid.apple.com.login-verify-account-security.info",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 100.0,
+    "safety_score": 0.0,
+    "model_used": "Decision Tree",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login, account, verify"
+      },
+      {
+        "level": "warning",
+        "title": "Multiple Subdomains",
+        "desc": "Found 3 subdomains, which can mask the true root domain."
+      }
+    ],
+    "features": {
+      "url_length": 61,
+      "num_dots": 4,
+      "num_hyphens": 3,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 3,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 3,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [
+      "login",
+      "account",
+      "verify",
+      "security"
+    ],
+    "timestamp": "2026-08-10 20:28:14"
+  },
+  {
+    "id": 63,
+    "url": "https://appleid.apple.com.login-verify-account-security.info/",
+    "domain": "appleid.apple.com.login-verify-account-security.info",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 77.0,
+    "safety_score": 23.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login, account, verify"
+      },
+      {
+        "level": "warning",
+        "title": "Multiple Subdomains",
+        "desc": "Found 3 subdomains, which can mask the true root domain."
+      }
+    ],
+    "features": {
+      "url_length": 61,
+      "num_dots": 4,
+      "num_hyphens": 3,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 3,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 3,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [
+      "login",
+      "account",
+      "verify",
+      "security"
+    ],
+    "timestamp": "2026-08-10 20:28:10"
+  },
+  {
+    "id": 62,
+    "url": "https://appleid.apple.com.login-verify-account-security.info/",
+    "domain": "appleid.apple.com.login-verify-account-security.info",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 100.0,
+    "safety_score": 0.0,
+    "model_used": "Decision Tree",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login, account, verify"
+      },
+      {
+        "level": "warning",
+        "title": "Multiple Subdomains",
+        "desc": "Found 3 subdomains, which can mask the true root domain."
+      }
+    ],
+    "features": {
+      "url_length": 61,
+      "num_dots": 4,
+      "num_hyphens": 3,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 3,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 3,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [
+      "login",
+      "account",
+      "verify",
+      "security"
+    ],
+    "timestamp": "2026-08-10 20:28:03"
+  },
+  {
+    "id": 61,
+    "url": "http://appleid.apple.com.login-verify-account-security.info/",
+    "domain": "appleid.apple.com.login-verify-account-security.info",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 100.0,
+    "safety_score": 0.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login, account, verify"
+      },
+      {
+        "level": "warning",
+        "title": "Multiple Subdomains",
+        "desc": "Found 3 subdomains, which can mask the true root domain."
+      }
+    ],
+    "features": {
+      "url_length": 60,
+      "num_dots": 4,
+      "num_hyphens": 3,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 3,
+      "has_ip": 0,
+      "has_https": 0,
+      "num_subdomains": 3,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [
+      "login",
+      "account",
+      "verify",
+      "security"
+    ],
+    "timestamp": "2026-08-10 20:27:19"
+  },
+  {
+    "id": 60,
+    "url": "https://www.xyz-bank-login-verify.com/account/login?id=8923",
+    "domain": "www.xyz-bank-login-verify.com",
+    "verdict": "SUSPICIOUS",
+    "verdict_label": "Suspicious Domain / Potential Risk",
+    "verdict_color": "warning",
+    "phishing_risk_score": 66.0,
+    "safety_score": 34.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login, bank, account"
+      }
+    ],
+    "features": {
+      "url_length": 59,
+      "num_dots": 2,
+      "num_hyphens": 3,
+      "num_at": 0,
+      "num_question": 1,
+      "num_equal": 1,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 4,
+      "digit_ratio": 0.0678,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [
+      "login",
+      "bank",
+      "account",
+      "verify"
+    ],
+    "timestamp": "2026-08-10 20:26:42"
+  },
+  {
+    "id": 59,
+    "url": "https://www.xyz-bank-login-verify.com/account/login?id=8923",
+    "domain": "www.xyz-bank-login-verify.com",
+    "verdict": "SUSPICIOUS",
+    "verdict_label": "Suspicious Domain / Potential Risk",
+    "verdict_color": "warning",
+    "phishing_risk_score": 66.0,
+    "safety_score": 34.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login, bank, account"
+      }
+    ],
+    "features": {
+      "url_length": 59,
+      "num_dots": 2,
+      "num_hyphens": 3,
+      "num_at": 0,
+      "num_question": 1,
+      "num_equal": 1,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 4,
+      "digit_ratio": 0.0678,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [
+      "login",
+      "bank",
+      "account",
+      "verify"
+    ],
+    "timestamp": "2026-08-10 20:26:29"
+  },
+  {
+    "id": 58,
+    "url": "https://www.xyz-bank-login-verify.com/account/login?id=8923",
+    "domain": "www.xyz-bank-login-verify.com",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 100.0,
+    "safety_score": 0.0,
+    "model_used": "Decision Tree",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login, bank, account"
+      }
+    ],
+    "features": {
+      "url_length": 59,
+      "num_dots": 2,
+      "num_hyphens": 3,
+      "num_at": 0,
+      "num_question": 1,
+      "num_equal": 1,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 4,
+      "digit_ratio": 0.0678,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [
+      "login",
+      "bank",
+      "account",
+      "verify"
+    ],
+    "timestamp": "2026-08-10 20:26:24"
+  },
+  {
+    "id": 57,
+    "url": "https://www.xyz-bank-login-verify.com/account/login?id=8923",
+    "domain": "www.xyz-bank-login-verify.com",
+    "verdict": "SUSPICIOUS",
+    "verdict_label": "Suspicious Domain / Potential Risk",
+    "verdict_color": "warning",
+    "phishing_risk_score": 66.0,
+    "safety_score": 34.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login, bank, account"
+      }
+    ],
+    "features": {
+      "url_length": 59,
+      "num_dots": 2,
+      "num_hyphens": 3,
+      "num_at": 0,
+      "num_question": 1,
+      "num_equal": 1,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 4,
+      "digit_ratio": 0.0678,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [
+      "login",
+      "bank",
+      "account",
+      "verify"
+    ],
+    "timestamp": "2026-08-10 20:26:15"
+  },
+  {
+    "id": 56,
+    "url": "http://www.xyz-bank-login-verify.com/account/login?id=8923",
+    "domain": "www.xyz-bank-login-verify.com",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 98.0,
+    "safety_score": 2.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login, bank, account"
+      }
+    ],
+    "features": {
+      "url_length": 58,
+      "num_dots": 2,
+      "num_hyphens": 3,
+      "num_at": 0,
+      "num_question": 1,
+      "num_equal": 1,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 0,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 4,
+      "digit_ratio": 0.069,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [
+      "login",
+      "bank",
+      "account",
+      "verify"
+    ],
+    "timestamp": "2026-08-10 20:26:07"
+  },
+  {
+    "id": 55,
+    "url": "http://github.com/torvalds/linux",
+    "domain": "github.com",
+    "verdict": "SUSPICIOUS",
+    "verdict_label": "Suspicious Domain / Potential Risk",
+    "verdict_color": "warning",
+    "phishing_risk_score": 60.0,
+    "safety_score": 40.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      }
+    ],
+    "features": {
+      "url_length": 32,
+      "num_dots": 1,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 0,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-10 20:26:02"
+  },
+  {
+    "id": 54,
+    "url": "https://github.com/torvalds/linux",
+    "domain": "github.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 17.0,
+    "safety_score": 83.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 33,
+      "num_dots": 1,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-10 20:25:57"
+  },
+  {
+    "id": 53,
+    "url": "https://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 0.0,
+    "safety_score": 100.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 22,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-10 20:25:54"
+  },
+  {
+    "id": 52,
+    "url": "https://202.131.126.214/login/index.php",
+    "domain": "202.131.126.214",
+    "verdict": "SUSPICIOUS",
+    "verdict_label": "Suspicious Domain / Potential Risk",
+    "verdict_color": "warning",
+    "phishing_risk_score": 40.0,
+    "safety_score": 60.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "Raw IP Address Used",
+        "desc": "The domain uses an IP address directly instead of a registered domain name."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login"
+      },
+      {
+        "level": "warning",
+        "title": "Multiple Subdomains",
+        "desc": "Found 2 subdomains, which can mask the true root domain."
+      }
+    ],
+    "features": {
+      "url_length": 39,
+      "num_dots": 4,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 1,
+      "has_https": 1,
+      "num_subdomains": 2,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 1,
+      "prefix_suffix": 0,
+      "num_digits": 12,
+      "digit_ratio": 0.3077,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [
+      "login"
+    ],
+    "timestamp": "2026-08-10 20:23:36"
+  },
+  {
+    "id": 51,
+    "url": "http://202.131.126.214/login/index.php",
+    "domain": "202.131.126.214",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 87.0,
+    "safety_score": 13.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "Raw IP Address Used",
+        "desc": "The domain uses an IP address directly instead of a registered domain name."
+      },
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login"
+      },
+      {
+        "level": "warning",
+        "title": "Multiple Subdomains",
+        "desc": "Found 2 subdomains, which can mask the true root domain."
+      }
+    ],
+    "features": {
+      "url_length": 38,
+      "num_dots": 4,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 1,
+      "has_https": 0,
+      "num_subdomains": 2,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 1,
+      "prefix_suffix": 0,
+      "num_digits": 12,
+      "digit_ratio": 0.3158,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [
+      "login"
+    ],
+    "timestamp": "2026-08-10 20:22:44"
+  },
+  {
+    "id": 50,
+    "url": "https://ojas.gujarat.gov.in/GSRTCJobApply.aspx?sid=zlkvQxSZgjY%3d&yr=iNSQ32x8ipg%3d&ano=xXMOVI44Hcg%3d",
+    "domain": "ojas.gujarat.gov.in",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 6.0,
+    "safety_score": 94.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Official Trusted TLD (.gov / .edu)",
+        "desc": "Domain belongs to an official government or educational extension."
+      },
+      {
+        "level": "warning",
+        "title": "Long URL Length",
+        "desc": "URL is 102 characters long, which is common in obfuscated phishing links."
+      }
+    ],
+    "features": {
+      "url_length": 102,
+      "num_dots": 4,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 1,
+      "num_equal": 3,
+      "num_slash": 3,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 8,
+      "digit_ratio": 0.0784,
+      "is_trusted_tld": 1
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-10 20:22:35"
+  },
+  {
+    "id": 49,
+    "url": "https://ojas.gujarat.gov.in/GSRTCJobApply.aspx?sid=zlkvQxSZgjY%3d&yr=iNSQ32x8ipg%3d&ano=xXMOVI44Hcg%3d",
+    "domain": "ojas.gujarat.gov.in",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 6.0,
+    "safety_score": 94.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Official Trusted TLD (.gov / .edu)",
+        "desc": "Domain belongs to an official government or educational extension."
+      },
+      {
+        "level": "warning",
+        "title": "Long URL Length",
+        "desc": "URL is 102 characters long, which is common in obfuscated phishing links."
+      }
+    ],
+    "features": {
+      "url_length": 102,
+      "num_dots": 4,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 1,
+      "num_equal": 3,
+      "num_slash": 3,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 8,
+      "digit_ratio": 0.0784,
+      "is_trusted_tld": 1
+    },
+    "keywords_found": [],
+    "timestamp": "2026-08-10 20:22:26"
+  },
+  {
+    "id": 48,
+    "url": "https://www.digitalgujarat.gov.in/loginapp/CitizenLogin.aspx",
+    "domain": "www.digitalgujarat.gov.in",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 1.4,
+    "safety_score": 98.6,
+    "model_used": "Logistic Regression",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Official Trusted TLD (.gov / .edu)",
+        "desc": "Domain belongs to an official government or educational extension."
+      },
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 60,
+      "num_dots": 4,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 1,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 1
+    },
+    "keywords_found": [
+      "login"
+    ],
+    "timestamp": "2026-07-31 21:19:18"
+  },
+  {
+    "id": 47,
+    "url": "https://www.digitalgujarat.gov.in/loginapp/CitizenLogin.aspx",
+    "domain": "www.digitalgujarat.gov.in",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 3.0,
+    "safety_score": 97.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Official Trusted TLD (.gov / .edu)",
+        "desc": "Domain belongs to an official government or educational extension."
+      },
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 60,
+      "num_dots": 4,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 1,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 1
+    },
+    "keywords_found": [
+      "login"
+    ],
+    "timestamp": "2026-07-31 21:12:01"
+  },
+  {
+    "id": 46,
+    "url": "https://github.com/torvalds/linux",
+    "domain": "github.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 0.6,
+    "safety_score": 99.4,
+    "model_used": "Logistic Regression",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 33,
+      "num_dots": 1,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-07-29 13:45:49"
+  },
+  {
+    "id": 45,
+    "url": "https://github.com/torvalds/linux",
+    "domain": "github.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 0.0,
+    "safety_score": 100.0,
+    "model_used": "Decision Tree",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 33,
+      "num_dots": 1,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 0,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-07-29 13:45:39"
+  },
+  {
+    "id": 44,
+    "url": "http://appleid.apple.com.login-verify-account-security.info/",
+    "domain": "appleid.apple.com.login-verify-account-security.info",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 100.0,
+    "safety_score": 0.0,
+    "model_used": "Decision Tree",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login, account, verify"
+      },
+      {
+        "level": "warning",
+        "title": "Multiple Subdomains",
+        "desc": "Found 3 subdomains, which can mask the true root domain."
+      }
+    ],
+    "features": {
+      "url_length": 60,
+      "num_dots": 4,
+      "num_hyphens": 3,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 3,
+      "has_ip": 0,
+      "has_https": 0,
+      "num_subdomains": 3,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [
+      "login",
+      "account",
+      "verify",
+      "security"
+    ],
+    "timestamp": "2026-07-29 13:45:14"
+  },
+  {
+    "id": 43,
+    "url": "http://appleid.apple.com.login-verify-account-security.info/",
+    "domain": "appleid.apple.com.login-verify-account-security.info",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 100.0,
+    "safety_score": 0.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login, account, verify"
+      },
+      {
+        "level": "warning",
+        "title": "Multiple Subdomains",
+        "desc": "Found 3 subdomains, which can mask the true root domain."
+      }
+    ],
+    "features": {
+      "url_length": 60,
+      "num_dots": 4,
+      "num_hyphens": 3,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 3,
+      "has_ip": 0,
+      "has_https": 0,
+      "num_subdomains": 3,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [
+      "login",
+      "account",
+      "verify",
+      "security"
+    ],
+    "timestamp": "2026-07-29 13:45:06"
+  },
+  {
+    "id": 42,
+    "url": "http://appleid.apple.com.login-verify-account-security.info/",
+    "domain": "appleid.apple.com.login-verify-account-security.info",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 100.0,
+    "safety_score": 0.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login, account, verify"
+      },
+      {
+        "level": "warning",
+        "title": "Multiple Subdomains",
+        "desc": "Found 3 subdomains, which can mask the true root domain."
+      }
+    ],
+    "features": {
+      "url_length": 60,
+      "num_dots": 4,
+      "num_hyphens": 3,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 3,
+      "has_ip": 0,
+      "has_https": 0,
+      "num_subdomains": 3,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [
+      "login",
+      "account",
+      "verify",
+      "security"
+    ],
+    "timestamp": "2026-07-29 13:18:56"
+  },
+  {
+    "id": 41,
+    "url": "http://192.168.1.45/paypal/signin/verification.php",
+    "domain": "192.168.1.45",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 95.0,
+    "safety_score": 5.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "danger",
+        "title": "Raw IP Address Used",
+        "desc": "The domain uses an IP address directly instead of a registered domain name."
+      },
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: signin, verification, paypal"
+      },
+      {
+        "level": "warning",
+        "title": "Multiple Subdomains",
+        "desc": "Found 2 subdomains, which can mask the true root domain."
+      }
+    ],
+    "features": {
+      "url_length": 50,
+      "num_dots": 4,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 5,
+      "has_ip": 1,
+      "has_https": 0,
+      "num_subdomains": 2,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 3,
+      "prefix_suffix": 0,
+      "num_digits": 9,
+      "digit_ratio": 0.18,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [
+      "signin",
+      "verification",
+      "paypal"
+    ],
+    "timestamp": "2026-07-29 13:18:50"
+  },
+  {
+    "id": 40,
+    "url": "https://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 0.0,
+    "safety_score": 100.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 22,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-07-29 13:18:46"
+  },
+  {
+    "id": 39,
+    "url": "http://www.xyz-bank-login-verify.com/account/login?id=8923",
+    "domain": "www.xyz-bank-login-verify.com",
+    "verdict": "PHISHING",
+    "verdict_label": "High Risk Phishing Site",
+    "verdict_color": "danger",
+    "phishing_risk_score": 98.0,
+    "safety_score": 2.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      },
+      {
+        "level": "warning",
+        "title": "Hyphen in Domain Name",
+        "desc": "Phishing sites often use hyphens in domain names to impersonate brands (e.g. paypal-verify.com)."
+      },
+      {
+        "level": "warning",
+        "title": "Sensitive Keywords Found",
+        "desc": "Found sensitive keywords: login, bank, account"
+      }
+    ],
+    "features": {
+      "url_length": 58,
+      "num_dots": 2,
+      "num_hyphens": 3,
+      "num_at": 0,
+      "num_question": 1,
+      "num_equal": 1,
+      "num_slash": 4,
+      "has_ip": 0,
+      "has_https": 0,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 4,
+      "prefix_suffix": 1,
+      "num_digits": 4,
+      "digit_ratio": 0.069,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [
+      "login",
+      "bank",
+      "account",
+      "verify"
+    ],
+    "timestamp": "2026-07-29 12:34:33"
+  },
+  {
+    "id": 38,
+    "url": "https://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 0.0,
+    "safety_score": 100.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "safe",
+        "title": "Clean URL Structure",
+        "desc": "No suspicious lexical anomalies detected in URL syntax."
+      }
+    ],
+    "features": {
+      "url_length": 22,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 1,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-07-29 12:33:55"
+  },
+  {
+    "id": 37,
+    "url": "http://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SUSPICIOUS",
+    "verdict_label": "Suspicious Domain / Potential Risk",
+    "verdict_color": "warning",
+    "phishing_risk_score": 48.0,
+    "safety_score": 52.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      }
+    ],
+    "features": {
+      "url_length": 21,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 0,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-07-29 12:33:43"
+  },
+  {
+    "id": 36,
+    "url": "http://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SUSPICIOUS",
+    "verdict_label": "Suspicious Domain / Potential Risk",
+    "verdict_color": "warning",
+    "phishing_risk_score": 48.0,
+    "safety_score": 52.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      }
+    ],
+    "features": {
+      "url_length": 21,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 0,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-07-29 12:33:28"
+  },
+  {
+    "id": 35,
+    "url": "http://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 24.1,
+    "safety_score": 75.9,
+    "model_used": "Logistic Regression",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      }
+    ],
+    "features": {
+      "url_length": 21,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 0,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-07-29 12:33:23"
+  },
+  {
+    "id": 34,
+    "url": "http://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SUSPICIOUS",
+    "verdict_label": "Suspicious Domain / Potential Risk",
+    "verdict_color": "warning",
+    "phishing_risk_score": 48.0,
+    "safety_score": 52.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      }
+    ],
+    "features": {
+      "url_length": 21,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 0,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-07-29 12:33:13"
+  },
+  {
+    "id": 33,
+    "url": "http://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SUSPICIOUS",
+    "verdict_label": "Suspicious Domain / Potential Risk",
+    "verdict_color": "warning",
+    "phishing_risk_score": 48.0,
+    "safety_score": 52.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      }
+    ],
+    "features": {
+      "url_length": 21,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 0,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-07-28 10:43:32"
+  },
+  {
+    "id": 32,
+    "url": "http://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SUSPICIOUS",
+    "verdict_label": "Suspicious Domain / Potential Risk",
+    "verdict_color": "warning",
+    "phishing_risk_score": 48.0,
+    "safety_score": 52.0,
+    "model_used": "Random Forest",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      }
+    ],
+    "features": {
+      "url_length": 21,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 0,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-07-28 10:43:24"
+  },
+  {
+    "id": 31,
+    "url": "http://www.google.com",
+    "domain": "www.google.com",
+    "verdict": "SAFE",
+    "verdict_label": "Legitimate & Safe Website",
+    "verdict_color": "safe",
+    "phishing_risk_score": 24.1,
+    "safety_score": 75.9,
+    "model_used": "Logistic Regression",
+    "risk_signals": [
+      {
+        "level": "warning",
+        "title": "No HTTPS Encryption",
+        "desc": "The connection uses unencrypted HTTP protocol."
+      }
+    ],
+    "features": {
+      "url_length": 21,
+      "num_dots": 2,
+      "num_hyphens": 0,
+      "num_at": 0,
+      "num_question": 0,
+      "num_equal": 0,
+      "num_slash": 2,
+      "has_ip": 0,
+      "has_https": 0,
+      "num_subdomains": 1,
+      "is_shortened": 0,
+      "suspicious_keywords_count": 0,
+      "prefix_suffix": 0,
+      "num_digits": 0,
+      "digit_ratio": 0.0,
+      "is_trusted_tld": 0
+    },
+    "keywords_found": [],
+    "timestamp": "2026-07-28 10:43:13"
+  }
+]
